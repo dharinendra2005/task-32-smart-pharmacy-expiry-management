@@ -1,0 +1,6 @@
+fridge_code,temperature_c,recorded_at,notes
+FRG-01,4.4,2026-12-16 08:00:00,Routine morning synthetic logger check
+FRG-02,5.7,2026-12-16 08:05:00,Routine morning synthetic logger check
+FRG-03,8.9,2026-12-16 08:10:00,Door seal warmup alert sample
+FRG-04,4.2,2026-12-16 08:15:00,Routine morning synthetic logger check
+FRG-05,1.6,2026-12-16 08:20:00,Overcooling thermostat drift sample

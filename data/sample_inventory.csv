@@ -1,0 +1,6 @@
+store_code,medicine_name,category,batch_number,quantity,reorder_level,purchase_price,selling_price,expiry_date,supplier_name
+STR-01,Crocin Advance 500,Analgesics,CRC-2612A,120,40,18.50,28.00,2027-06-30,Apex Pharma Distributors (Sample)
+STR-02,Augmentin 625 Duo,Antibiotics,AUG-2612N,35,30,145.00,210.00,2027-01-05,Apex Pharma Distributors (Sample)
+STR-03,Pan-D Capsule,Gastroenterology,PAN-2612S,90,45,110.00,165.00,2027-01-20,MedSource Wholesale Co. (Sample)
+STR-04,Lantus SoloStar 100IU,Insulin (Cold-Chain),LAN-2612E,25,15,620.00,840.00,2027-02-15,Lifeline Cold-Chain Logistics (Sample)
+STR-05,Vaxigrip Tetra,Vaccines (Cold-Chain),VAX-2612W,18,10,980.00,1350.00,2027-01-12,BioCare Vaccines & Biologics (Sample)
