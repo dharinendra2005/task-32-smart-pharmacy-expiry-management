@@ -1,0 +1,39 @@
+# Python & Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+
+# Environment & Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Local SQLite database (auto-generated on init)
+database/*.db
+*.sqlite
+*.sqlite3
+
+# Generated Reports (keep folder via .gitkeep)
+reports/*.csv
+reports/*.pdf
+!reports/.gitkeep
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
